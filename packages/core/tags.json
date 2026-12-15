@@ -15,6 +15,16 @@
     "read",
     "study"
   ],
+  "address-book-tabs": [
+    "address book tabs",
+    "book",
+    "contact",
+    "library",
+    "literature",
+    "phone",
+    "read",
+    "study"
+  ],
   "air-traffic-control": [
     "air traffic control",
     "atmosphere",
@@ -1818,6 +1828,20 @@
     "status",
     "y"
   ],
+  "battery-vertical-warning": [
+    "alert",
+    "battery vertical warning",
+    "caution",
+    "charge",
+    "column",
+    "device",
+    "energy",
+    "error",
+    "height",
+    "power",
+    "status",
+    "y"
+  ],
   "battery-warning": [
     "alert",
     "battery warning",
@@ -2327,6 +2351,13 @@
     "skyscraper",
     "tower"
   ],
+  "building-office": [
+    "architecture",
+    "building office",
+    "office",
+    "skyscraper",
+    "tower"
+  ],
   "buildings": [
     "architecture",
     "city",
@@ -2546,6 +2577,18 @@
   "car": [
     "automobile",
     "drive",
+    "transport",
+    "vehicle"
+  ],
+  "car-battery": [
+    "automobile",
+    "car battery",
+    "charge",
+    "device",
+    "drive",
+    "energy",
+    "power",
+    "status",
     "transport",
     "vehicle"
   ],
@@ -4144,6 +4187,13 @@
     "shape",
     "volume"
   ],
+  "cube-focus": [
+    "3d",
+    "box",
+    "cube focus",
+    "shape",
+    "volume"
+  ],
   "cube-transparent": [
     "3d",
     "alpha",
@@ -4316,6 +4366,17 @@
     "mouse",
     "pointer"
   ],
+  "cursor-text": [
+    "arrow",
+    "click",
+    "cursor text",
+    "editor",
+    "font",
+    "formatting",
+    "mouse",
+    "pointer",
+    "typography"
+  ],
   "cylinder": [
     "3d",
     "database",
@@ -4424,6 +4485,17 @@
     "phone",
     "spin",
     "turn"
+  ],
+  "device-tablet": [
+    "device",
+    "device tablet",
+    "electronics",
+    "gadget",
+    "hardware",
+    "ipad",
+    "mobile",
+    "phone",
+    "touchscreen"
   ],
   "device-tablet-camera": [
     "device",
@@ -5724,6 +5796,17 @@
     "storage",
     "unfold",
     "unlock"
+  ],
+  "folder-plus": [
+    "add",
+    "create",
+    "directory",
+    "document",
+    "files",
+    "folder plus",
+    "more",
+    "new",
+    "storage"
   ],
   "folder-simple": [
     "basic",
@@ -7942,6 +8025,17 @@
     "more",
     "new",
     "phone plus",
+    "smartphone",
+    "telephone"
+  ],
+  "phone-slash": [
+    "call",
+    "disabled",
+    "mobile",
+    "mute",
+    "none",
+    "off",
+    "phone slash",
     "smartphone",
     "telephone"
   ],
