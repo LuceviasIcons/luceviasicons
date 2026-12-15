@@ -3128,6 +3128,13 @@
     "plug",
     "power"
   ],
+  "chart-area": [
+    "analytics",
+    "chart area",
+    "data",
+    "graph",
+    "statistics"
+  ],
   "chart-bar": [
     "analytics",
     "bars",
@@ -3150,6 +3157,23 @@
     "statistics",
     "width",
     "x"
+  ],
+  "chart-bar-stacked": [
+    "analytics",
+    "bars",
+    "chart bar stacked",
+    "column",
+    "data",
+    "graph",
+    "histogram",
+    "statistics"
+  ],
+  "chart-candlestick": [
+    "analytics",
+    "chart candlestick",
+    "data",
+    "graph",
+    "statistics"
   ],
   "chart-donut": [
     "analytics",
@@ -3360,6 +3384,13 @@
     "mute",
     "none",
     "off",
+    "talk"
+  ],
+  "chat-sparkle": [
+    "bubble",
+    "chat sparkle",
+    "conversation",
+    "message",
     "talk"
   ],
   "chat-teardrop": [
@@ -3745,6 +3776,13 @@
   ],
   "cloud-fog": [
     "cloud fog",
+    "overcast",
+    "sky",
+    "storage",
+    "weather"
+  ],
+  "cloud-hail": [
+    "cloud hail",
     "overcast",
     "sky",
     "storage",
@@ -6711,6 +6749,11 @@
     "set theory",
     "venn diagram"
   ],
+  "key": [
+    "enter",
+    "keyboard",
+    "keycap"
+  ],
   "key-return": [
     "enter",
     "key return",
@@ -7058,6 +7101,9 @@
     "unfold",
     "unlock"
   ],
+  "magic-wand": [
+    "magic wand"
+  ],
   "magnet": [
     "attract",
     "magnetic",
@@ -7403,6 +7449,12 @@
     "plain",
     "song",
     "sound"
+  ],
+  "navigation-arrow": [
+    "direction",
+    "navigation",
+    "navigation arrow",
+    "pointer"
   ],
   "network": [
     "connections",
@@ -8063,6 +8115,13 @@
     "inside",
     "picture in picture"
   ],
+  "piggy-bank": [
+    "building",
+    "finance",
+    "institution",
+    "money",
+    "piggy bank"
+  ],
   "placeholder": [
     "blank",
     "empty",
@@ -8124,6 +8183,12 @@
     "outlet",
     "plugs connected",
     "power"
+  ],
+  "plus": [
+    "add",
+    "create",
+    "more",
+    "new"
   ],
   "plus-circle": [
     "add",
@@ -9146,11 +9211,24 @@
     "sd",
     "standard definition"
   ],
+  "star": [
+    "bookmark",
+    "favorite",
+    "rating"
+  ],
   "star-and-crescent": [
     "bookmark",
     "favorite",
     "rating",
     "star and crescent"
+  ],
+  "star-half": [
+    "bookmark",
+    "favorite",
+    "fifty",
+    "partial",
+    "rating",
+    "star half"
   ],
   "steps": [
     "footsteps",
@@ -9246,6 +9324,13 @@
     "sunshine",
     "weather"
   ],
+  "sun-horizon": [
+    "bright",
+    "daylight",
+    "sun horizon",
+    "sunshine",
+    "weather"
+  ],
   "superset-of": [
     "contains",
     "math",
@@ -9315,6 +9400,9 @@
     "shell",
     "terminal window",
     "ui"
+  ],
+  "test-tube": [
+    "test tube"
   ],
   "text-a-underline": [
     "editor",
@@ -9603,6 +9691,18 @@
     "3",
     "three d"
   ],
+  "thumbs-down": [
+    "below",
+    "bottom",
+    "south",
+    "thumbs down"
+  ],
+  "thumbs-up": [
+    "above",
+    "north",
+    "thumbs up",
+    "top"
+  ],
   "tilde": [
     "approximate",
     "punctuation",
@@ -9685,6 +9785,12 @@
     "pointer",
     "top",
     "tray arrow up"
+  ],
+  "tree": [
+    "branch",
+    "directory",
+    "hierarchy",
+    "nature"
   ],
   "tree-structure": [
     "branch",
@@ -10002,6 +10108,13 @@
     "notification",
     "phone",
     "silent mode"
+  ],
+  "video-camera": [
+    "photo",
+    "photography",
+    "picture",
+    "snapshot",
+    "video camera"
   ],
   "vignette": [
     "effect",

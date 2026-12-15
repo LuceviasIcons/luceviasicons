@@ -1619,6 +1619,11 @@
     "changed": "2026-09-05",
     "hash": "655081511230"
   },
+  "chart-area": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "749cda3a95a9"
+  },
   "chart-bar": {
     "added": "2026-08-09",
     "changed": "2026-09-05",
@@ -1628,6 +1633,16 @@
     "added": "2026-08-09",
     "changed": "2026-09-05",
     "hash": "cedf1efe6bb9"
+  },
+  "chart-bar-stacked": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "02ccbea9b514"
+  },
+  "chart-candlestick": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "32c4b9a38b3e"
   },
   "chart-donut": {
     "added": "2026-08-09",
@@ -1723,6 +1738,11 @@
     "added": "2026-08-07",
     "changed": "2026-09-05",
     "hash": "69e1cd4f735c"
+  },
+  "chat-sparkle": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "84adb668799a"
   },
   "chat-teardrop": {
     "added": "2026-08-07",
@@ -1953,6 +1973,11 @@
     "added": "2026-08-07",
     "changed": "2026-09-05",
     "hash": "23b2fd2cdbc7"
+  },
+  "cloud-hail": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "9b5b9e42b8a9"
   },
   "cloud-lightning": {
     "added": "2026-08-07",
@@ -3604,6 +3629,11 @@
     "changed": "2026-09-05",
     "hash": "f0057fc649ad"
   },
+  "hammer": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "a2020e1389df"
+  },
   "hand-pointing": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
@@ -3654,6 +3684,11 @@
     "changed": "2026-09-05",
     "hash": "73b798f1b6e9"
   },
+  "headphones": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "480989897498"
+  },
   "heart": {
     "added": "2026-08-08",
     "changed": "2026-09-05",
@@ -3683,6 +3718,11 @@
     "added": "2026-08-29",
     "changed": "2026-09-05",
     "hash": "727d40e08794"
+  },
+  "hospital": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "4dc2398b4639"
   },
   "hourglass": {
     "added": "0",
@@ -3779,6 +3819,16 @@
     "changed": "2026-09-05",
     "hash": "21296e4bc9f1"
   },
+  "kanban": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "c313c3fc3312"
+  },
+  "key": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "0887f265081b"
+  },
   "key-return": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
@@ -3794,10 +3844,20 @@
     "changed": "2026-09-05",
     "hash": "0aa86fc025f6"
   },
+  "laptop": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "45f6b06b1dd6"
+  },
   "layout": {
     "added": "0",
     "changed": "2026-09-05",
     "hash": "8ce163033bdb"
+  },
+  "leaf": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "59a39b5b164f"
   },
   "lectern": {
     "added": "2026-08-29",
@@ -3984,6 +4044,11 @@
     "changed": "2026-09-05",
     "hash": "15e2e38c001b"
   },
+  "magic-wand": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "8779d41ddf11"
+  },
   "magnet": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
@@ -4043,6 +4108,11 @@
     "added": "2026-08-29",
     "changed": "2026-09-05",
     "hash": "af0a60f24a8c"
+  },
+  "medal": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "5e932fec37df"
   },
   "megaphone": {
     "added": "2026-08-19",
@@ -4109,6 +4179,16 @@
     "changed": "2026-09-05",
     "hash": "3c0406350064"
   },
+  "motorcycle": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "a4b09de4955b"
+  },
+  "mountains": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "9d8e7b48ecc8"
+  },
   "mouse": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
@@ -4168,6 +4248,11 @@
     "added": "2026-08-29",
     "changed": "2026-09-05",
     "hash": "d6d71d990932"
+  },
+  "navigation-arrow": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "64becf9a5ee5"
   },
   "network": {
     "added": "2026-08-29",
@@ -4389,6 +4474,11 @@
     "changed": "2026-09-05",
     "hash": "5e6813970167"
   },
+  "palette": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "862cdfe840f5"
+  },
   "paper-plane": {
     "added": "2026-08-19",
     "changed": "2026-09-05",
@@ -4459,6 +4549,11 @@
     "changed": "2026-09-05",
     "hash": "e61ffc3f631b"
   },
+  "percent": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "fd3d03573914"
+  },
   "perspective": {
     "added": "0",
     "changed": "2026-09-05",
@@ -4524,6 +4619,16 @@
     "changed": "2026-09-05",
     "hash": "7da5cd673031"
   },
+  "piggy-bank": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "59c593b08dc4"
+  },
+  "pill": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "e3dc8ee622f9"
+  },
   "placeholder": {
     "added": "0",
     "changed": "2026-09-05",
@@ -4569,6 +4674,11 @@
     "changed": "2026-09-05",
     "hash": "aa8ab9dcf2c4"
   },
+  "plus": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "3ccde13d056a"
+  },
   "plus-circle": {
     "added": "2026-08-19",
     "changed": "2026-09-05",
@@ -4584,6 +4694,11 @@
     "changed": "2026-09-05",
     "hash": "5e93a945e040"
   },
+  "power": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "63488abf13de"
+  },
   "presentation": {
     "added": "2026-08-19",
     "changed": "2026-09-05",
@@ -4593,6 +4708,11 @@
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "e1b57daaf96a"
+  },
+  "printer": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "124a44b631f5"
   },
   "prohibit": {
     "added": "2026-08-29",
@@ -4648,6 +4768,11 @@
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "6cb80e09f2cd"
+  },
+  "quotes": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "41a93ed81eae"
   },
   "radical": {
     "added": "2026-08-29",
@@ -4719,6 +4844,16 @@
     "changed": "2026-09-05",
     "hash": "8cbbfb67b184"
   },
+  "robot": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "b90bc1f702a5"
+  },
+  "rocket": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "0386fb58f0ad"
+  },
   "rows": {
     "added": "0",
     "changed": "2026-09-05",
@@ -4734,10 +4869,25 @@
     "changed": "2026-09-05",
     "hash": "8931e3948a85"
   },
+  "ruler": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "dd72aec66625"
+  },
   "scan": {
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "81fad4619a1d"
+  },
+  "scissors": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "079a81f7d179"
+  },
+  "scooter": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "13854bfc7fc8"
   },
   "screencast": {
     "added": "2026-08-19",
@@ -5004,6 +5154,16 @@
     "changed": "2026-09-05",
     "hash": "d82ca4f773ab"
   },
+  "sparkle": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "069a1dbacd93"
+  },
+  "sparkles": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "ab13a2e61945"
+  },
   "speaker-high": {
     "added": "2026-08-07",
     "changed": "2026-09-05",
@@ -5134,15 +5294,30 @@
     "changed": "2026-09-05",
     "hash": "9df4bd5e0417"
   },
+  "star": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "83080e491bcc"
+  },
   "star-and-crescent": {
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "e017589d1936"
   },
+  "star-half": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "de082c0897d1"
+  },
   "steps": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
     "hash": "2ed5841ae2ff"
+  },
+  "stethoscope": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "91b2bab0e97c"
   },
   "sticker": {
     "added": "2026-08-29",
@@ -5209,6 +5384,11 @@
     "changed": "2026-09-05",
     "hash": "23e5807ba347"
   },
+  "sun-horizon": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "11cf8df714cb"
+  },
   "superset-of": {
     "added": "2026-08-19",
     "changed": "2026-09-05",
@@ -5223,6 +5403,16 @@
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "c8ab519e90b6"
+  },
+  "syringe": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "31f57b5578bd"
+  },
+  "table": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "ad982a95b910"
   },
   "tag": {
     "added": "2026-08-19",
@@ -5239,6 +5429,16 @@
     "changed": "2026-09-05",
     "hash": "5a45a618b362"
   },
+  "target": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "844d254ff00c"
+  },
+  "taxi": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "c7e4bd9635b4"
+  },
   "tea-bag": {
     "added": "2026-08-19",
     "changed": "2026-09-05",
@@ -5249,6 +5449,11 @@
     "changed": "2026-09-05",
     "hash": "4c0e728456b0"
   },
+  "tent": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "3efa6a800d4d"
+  },
   "terminal": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
@@ -5258,6 +5463,11 @@
     "added": "2026-08-29",
     "changed": "2026-09-05",
     "hash": "158d18a5a971"
+  },
+  "test-tube": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "e6793f7bdb5d"
   },
   "text-a-underline": {
     "added": "2026-08-08",
@@ -5404,6 +5614,21 @@
     "changed": "2026-09-05",
     "hash": "add2bbb4d01c"
   },
+  "thumbs-down": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "7c1cf80a394c"
+  },
+  "thumbs-up": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "3b040eb803a1"
+  },
+  "ticket": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "b29c11aba039"
+  },
   "tilde": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
@@ -5423,6 +5648,21 @@
     "added": "2026-08-29",
     "changed": "2026-09-05",
     "hash": "8112b2922c5f"
+  },
+  "toolbox": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "81ecd7728f53"
+  },
+  "tooth": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "5f80f7238022"
+  },
+  "tornado": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "9c28498a87b1"
   },
   "tote": {
     "added": "2026-08-29",
@@ -5444,6 +5684,11 @@
     "changed": "2026-09-05",
     "hash": "ab87d83198fd"
   },
+  "train": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "a16dbcf959d3"
+  },
   "trash": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
@@ -5463,6 +5708,11 @@
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "9d82ca6ee832"
+  },
+  "tree": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "7a2dd9a0f700"
   },
   "tree-structure": {
     "added": "2026-08-29",
@@ -5494,6 +5744,21 @@
     "changed": "2026-09-05",
     "hash": "a97bfc138c23"
   },
+  "trophy": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "df3ea7c6f0bd"
+  },
+  "truck": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "d681c90e6d38"
+  },
+  "umbrella": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "87df932facf0"
+  },
   "union": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
@@ -5518,6 +5783,11 @@
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "7f92c46ffc85"
+  },
+  "usb": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "33c23e75cf27"
   },
   "user": {
     "added": "2026-08-09",
@@ -5634,6 +5904,11 @@
     "changed": "2026-09-05",
     "hash": "5121b4fcf722"
   },
+  "video-camera": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "6e7ea3dfefaa"
+  },
   "vignette": {
     "added": "0",
     "changed": "2026-09-05",
@@ -5643,6 +5918,16 @@
     "added": "2026-08-29",
     "changed": "2026-09-05",
     "hash": "008a303e68fd"
+  },
+  "virus": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "67443890f0a9"
+  },
+  "wallet": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "7f86c4de6351"
   },
   "warning": {
     "added": "2026-08-29",
@@ -5704,6 +5989,11 @@
     "changed": "2026-09-05",
     "hash": "6c682cf1e460"
   },
+  "wheelchair": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "978c9b8a3987"
+  },
   "wifi-high": {
     "added": "2026-08-09",
     "changed": "2026-09-05",
@@ -5738,6 +6028,11 @@
     "added": "2026-08-29",
     "changed": "2026-09-05",
     "hash": "5c230ce11296"
+  },
+  "wrench": {
+    "added": "2026-12-15",
+    "changed": "2026-12-15",
+    "hash": "35891e4dcb09"
   },
   "x": {
     "added": "2026-09-05",
