@@ -5,7 +5,7 @@ reports of icons that look wrong.
 
 ## Requesting an icon
 
-Open an [icon request](https://github.com/LuceviasIcons/luceviasicons/issues/new?template=icon-request.yml).
+Open an [icon request](https://github.com/NewChristmas/luceviasicons/issues/new?template=icon-request.yml).
 Search the [catalog](https://luceviasicons.com) first — the set is larger than
 it looks and the search understands synonyms, so `cart` finds `basket`.
 
@@ -50,7 +50,7 @@ file means a stale catalog. CI checks this.
 
 ## Reporting a problem
 
-An [issue](https://github.com/LuceviasIcons/luceviasicons/issues/new?template=bug.yml)
+An [issue](https://github.com/NewChristmas/luceviasicons/issues/new?template=bug.yml)
 with the icon name and a screenshot is enough. "This looks off at 16px" is a
 perfectly good report — optical problems are the ones worth hearing about.
 

@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 Please report privately through
-[GitHub Security Advisories](https://github.com/LuceviasIcons/luceviasicons/security/advisories/new),
+[GitHub Security Advisories](https://github.com/NewChristmas/luceviasicons/security/advisories/new),
 not as a public issue.
 
 Expect a first reply within a few days. This is a small project maintained by
