@@ -23,7 +23,7 @@ Four weights · tree-shakeable React components · MIT
 
 <br>
 
-[![CI](https://github.com/LuceviasIcons/luceviasicons/actions/workflows/ci.yml/badge.svg)](https://github.com/LuceviasIcons/luceviasicons/actions/workflows/ci.yml)
+[![CI](https://github.com/NewChristmas/luceviasicons/actions/workflows/ci.yml/badge.svg)](https://github.com/NewChristmas/luceviasicons/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/lucevias?color=black&label=npm)](https://www.npmjs.com/package/lucevias)
 [![one icon](https://img.shields.io/badge/one%20icon-~9%20KB-black)](#tree-shaking)
 [![license](https://img.shields.io/badge/license-MIT-black)](LICENSE)
